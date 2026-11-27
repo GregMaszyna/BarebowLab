@@ -1,0 +1,159 @@
+id,brand,model,construction,profile,diameter_class,category,spine,gpi,od_mm,id_mm,max_length_in,straightness
+arr_easton_x10_380,Easton,X10,Carbon/Aluminum,Barreled,3.2mm,Outdoor Micro,380,9.4,5.28,3.2,32.5,0.0015
+arr_easton_x10_410,Easton,X10,Carbon/Aluminum,Barreled,3.2mm,Outdoor Micro,410,8.9,5.21,3.2,32.25,0.0015
+arr_easton_x10_450,Easton,X10,Carbon/Aluminum,Barreled,3.2mm,Outdoor Micro,450,8.5,5.13,3.2,31.75,0.0015
+arr_easton_x10_500,Easton,X10,Carbon/Aluminum,Barreled,3.2mm,Outdoor Micro,500,8.0,5.05,3.2,31.25,0.0015
+arr_easton_x10_550,Easton,X10,Carbon/Aluminum,Barreled,3.2mm,Outdoor Micro,550,7.6,5.0,3.2,30.88,0.0015
+arr_easton_x10_600,Easton,X10,Carbon/Aluminum,Barreled,3.2mm,Outdoor Micro,600,7.2,4.95,3.2,30.38,0.0015
+arr_easton_x10_650,Easton,X10,Carbon/Aluminum,Barreled,3.2mm,Outdoor Micro,650,6.8,4.88,3.2,29.88,0.0015
+arr_easton_x10_700,Easton,X10,Carbon/Aluminum,Barreled,3.2mm,Outdoor Micro,700,6.4,4.83,3.2,29.38,0.0015
+arr_easton_x10pp_380,Easton,X10 Parallel Pro 3.2mm,Carbon/Aluminum,Parallel,3.2mm,Outdoor Micro,380,8.6,5.18,3.2,32.5,0.001
+arr_easton_x10pp_420,Easton,X10 Parallel Pro 3.2mm,Carbon/Aluminum,Parallel,3.2mm,Outdoor Micro,420,8.1,5.11,3.2,32.5,0.001
+arr_easton_x10pp_460,Easton,X10 Parallel Pro 3.2mm,Carbon/Aluminum,Parallel,3.2mm,Outdoor Micro,460,7.7,5.05,3.2,32.0,0.001
+arr_easton_x10pp_500,Easton,X10 Parallel Pro 3.2mm,Carbon/Aluminum,Parallel,3.2mm,Outdoor Micro,500,7.3,4.98,3.2,32.0,0.001
+arr_easton_x10pp_550,Easton,X10 Parallel Pro 3.2mm,Carbon/Aluminum,Parallel,3.2mm,Outdoor Micro,550,6.9,4.93,3.2,31.5,0.001
+arr_easton_x10pp_600,Easton,X10 Parallel Pro 3.2mm,Carbon/Aluminum,Parallel,3.2mm,Outdoor Micro,600,6.5,4.88,3.2,31.0,0.001
+arr_easton_x10pp_650,Easton,X10 Parallel Pro 3.2mm,Carbon/Aluminum,Parallel,3.2mm,Outdoor Micro,650,6.2,4.83,3.2,30.5,0.001
+arr_easton_x10pp_700,Easton,X10 Parallel Pro 3.2mm,Carbon/Aluminum,Parallel,3.2mm,Outdoor Micro,700,5.9,4.78,3.2,30.0,0.001
+arr_sky_prem_350,Skylon,Preminens,40T Carbon,Parallel,3.2mm,Outdoor Micro,350,8.47,5.25,3.2,32.0,0.0015
+arr_sky_prem_400,Skylon,Preminens,40T Carbon,Parallel,3.2mm,Outdoor Micro,400,7.93,5.17,3.2,32.0,0.0015
+arr_sky_prem_450,Skylon,Preminens,40T Carbon,Parallel,3.2mm,Outdoor Micro,450,7.42,5.04,3.2,32.0,0.0015
+arr_sky_prem_500,Skylon,Preminens,40T Carbon,Parallel,3.2mm,Outdoor Micro,500,6.9,4.9,3.2,32.0,0.0015
+arr_sky_prem_550,Skylon,Preminens,40T Carbon,Parallel,3.2mm,Outdoor Micro,550,6.5,4.84,3.2,32.0,0.0015
+arr_sky_prem_600,Skylon,Preminens,40T Carbon,Parallel,3.2mm,Outdoor Micro,600,6.1,4.78,3.2,32.0,0.0015
+arr_sky_prem_650,Skylon,Preminens,40T Carbon,Parallel,3.2mm,Outdoor Micro,650,5.83,4.73,3.2,31.0,0.0015
+arr_sky_prem_700,Skylon,Preminens,40T Carbon,Parallel,3.2mm,Outdoor Micro,700,5.55,4.67,3.2,31.0,0.0015
+arr_sky_perf_350,Skylon,Performa,40T Carbon,Parallel,3.2mm,Outdoor Micro,350,8.47,5.25,3.2,32.0,0.0015
+arr_sky_perf_400,Skylon,Performa,40T Carbon,Parallel,3.2mm,Outdoor Micro,400,7.93,5.17,3.2,32.0,0.0015
+arr_sky_perf_450,Skylon,Performa,40T Carbon,Parallel,3.2mm,Outdoor Micro,450,7.42,5.04,3.2,32.0,0.0015
+arr_sky_perf_500,Skylon,Performa,40T Carbon,Parallel,3.2mm,Outdoor Micro,500,6.9,4.9,3.2,32.0,0.0015
+arr_sky_perf_550,Skylon,Performa,40T Carbon,Parallel,3.2mm,Outdoor Micro,550,6.5,4.84,3.2,32.0,0.0015
+arr_sky_perf_600,Skylon,Performa,40T Carbon,Parallel,3.2mm,Outdoor Micro,600,6.1,4.78,3.2,32.0,0.0015
+arr_sky_perf_700,Skylon,Performa,40T Carbon,Parallel,3.2mm,Outdoor Micro,700,5.55,4.67,3.2,32.0,0.0015
+arr_sky_perf_800,Skylon,Performa,40T Carbon,Parallel,3.2mm,Outdoor Micro,800,5.06,4.59,3.2,32.0,0.0015
+arr_sky_para_400,Skylon,Paragon,40T Carbon,Parallel,3.2mm,Outdoor Micro,400,7.93,5.17,3.2,32.0,0.0015
+arr_sky_para_450,Skylon,Paragon,40T Carbon,Parallel,3.2mm,Outdoor Micro,450,7.42,5.04,3.2,32.0,0.0015
+arr_sky_para_500,Skylon,Paragon,40T Carbon,Parallel,3.2mm,Outdoor Micro,500,6.9,4.9,3.2,32.0,0.0015
+arr_sky_para_600,Skylon,Paragon,40T Carbon,Parallel,3.2mm,Outdoor Micro,600,6.1,4.78,3.2,32.0,0.0015
+arr_sky_para_700,Skylon,Paragon,40T Carbon,Parallel,3.2mm,Outdoor Micro,700,5.55,4.67,3.2,32.0,0.0015
+arr_pan_ca320_400,Pandarus,CA320,Carbon/Aluminum,Barreled,3.2mm,Outdoor Micro,400,8.7,5.2,3.2,32.0,0.001
+arr_pan_ca320_450,Pandarus,CA320,Carbon/Aluminum,Barreled,3.2mm,Outdoor Micro,450,8.2,5.1,3.2,32.0,0.001
+arr_pan_ca320_500,Pandarus,CA320,Carbon/Aluminum,Barreled,3.2mm,Outdoor Micro,500,7.7,5.0,3.2,31.5,0.001
+arr_pan_ca320_600,Pandarus,CA320,Carbon/Aluminum,Barreled,3.2mm,Outdoor Micro,600,6.9,4.88,3.2,30.5,0.001
+arr_easton_ace_370,Easton,A/C/E,Carbon/Aluminum,Barreled,4.2mm,Outdoor Target,370,7.8,5.84,4.19,32.5,0.0015
+arr_easton_ace_400,Easton,A/C/E,Carbon/Aluminum,Barreled,4.2mm,Outdoor Target,400,7.3,5.79,4.19,32.0,0.0015
+arr_easton_ace_430,Easton,A/C/E,Carbon/Aluminum,Barreled,4.2mm,Outdoor Target,430,6.9,5.72,4.19,31.5,0.0015
+arr_easton_ace_470,Easton,A/C/E,Carbon/Aluminum,Barreled,4.2mm,Outdoor Target,470,6.5,5.66,4.19,31.0,0.0015
+arr_easton_ace_520,Easton,A/C/E,Carbon/Aluminum,Barreled,4.2mm,Outdoor Target,520,6.1,5.61,4.19,30.5,0.0015
+arr_easton_ace_570,Easton,A/C/E,Carbon/Aluminum,Barreled,4.2mm,Outdoor Target,570,5.8,5.56,4.19,30.0,0.0015
+arr_easton_ace_620,Easton,A/C/E,Carbon/Aluminum,Barreled,4.2mm,Outdoor Target,620,5.4,5.51,4.19,29.5,0.0015
+arr_easton_ace_670,Easton,A/C/E,Carbon/Aluminum,Barreled,4.2mm,Outdoor Target,670,5.1,5.46,4.19,29.0,0.0015
+arr_easton_ace_720,Easton,A/C/E,Carbon/Aluminum,Barreled,4.2mm,Outdoor Target,720,4.9,5.41,4.19,28.5,0.0015
+arr_easton_av_340,Easton,Avance,All-Carbon,Parallel,4.2mm,Outdoor Target,340,8.8,6.1,4.2,33.25,0.003
+arr_easton_av_400,Easton,Avance,All-Carbon,Parallel,4.2mm,Outdoor Target,400,7.9,5.94,4.2,32.5,0.003
+arr_easton_av_450,Easton,Avance,All-Carbon,Parallel,4.2mm,Outdoor Target,450,7.2,5.82,4.2,32.0,0.003
+arr_easton_av_500,Easton,Avance,All-Carbon,Parallel,4.2mm,Outdoor Target,500,6.7,5.72,4.2,32.0,0.003
+arr_easton_av_550,Easton,Avance,All-Carbon,Parallel,4.2mm,Outdoor Target,550,6.2,5.61,4.2,31.5,0.003
+arr_easton_av_600,Easton,Avance,All-Carbon,Parallel,4.2mm,Outdoor Target,600,5.8,5.54,4.2,31.5,0.003
+arr_easton_av_660,Easton,Avance,All-Carbon,Parallel,4.2mm,Outdoor Target,660,5.5,5.46,4.2,31.0,0.003
+arr_easton_av_730,Easton,Avance,All-Carbon,Parallel,4.2mm,Outdoor Target,730,5.2,5.38,4.2,30.5,0.003
+arr_easton_av_810,Easton,Avance,All-Carbon,Parallel,4.2mm,Outdoor Target,810,4.9,5.33,4.2,30.0,0.003
+arr_vic_vap_350,Victory,VAP V1,High-Mod Carbon,Parallel,4.2mm,Outdoor Target,350,7.8,5.82,4.22,31.5,0.001
+arr_vic_vap_400,Victory,VAP V1,High-Mod Carbon,Parallel,4.2mm,Outdoor Target,400,7.1,5.66,4.22,31.5,0.001
+arr_vic_vap_450,Victory,VAP V1,High-Mod Carbon,Parallel,4.2mm,Outdoor Target,450,6.6,5.59,4.22,31.5,0.001
+arr_vic_vap_500,Victory,VAP V1,High-Mod Carbon,Parallel,4.2mm,Outdoor Target,500,6.2,5.54,4.22,31.5,0.001
+arr_vic_vap_600,Victory,VAP V1,High-Mod Carbon,Parallel,4.2mm,Outdoor Target,600,5.6,5.44,4.22,30.5,0.001
+arr_vic_vap_700,Victory,VAP V1,High-Mod Carbon,Parallel,4.2mm,Outdoor Target,700,5.3,5.36,4.22,30.5,0.001
+arr_vic_vap_800,Victory,VAP V1,High-Mod Carbon,Parallel,4.2mm,Outdoor Target,800,5.1,5.31,4.22,30.5,0.001
+arr_be_ximp_350,Black Eagle,X-Impact,High-Mod Carbon,Parallel,4.2mm,Outdoor Target,350,7.4,5.79,4.19,32.0,0.001
+arr_be_ximp_400,Black Eagle,X-Impact,High-Mod Carbon,Parallel,4.2mm,Outdoor Target,400,6.7,5.61,4.19,32.0,0.001
+arr_be_ximp_500,Black Eagle,X-Impact,High-Mod Carbon,Parallel,4.2mm,Outdoor Target,500,5.8,5.44,4.19,32.0,0.001
+arr_be_ximp_600,Black Eagle,X-Impact,High-Mod Carbon,Parallel,4.2mm,Outdoor Target,600,5.9,5.44,4.19,32.0,0.001
+arr_sky_rad_400,Skylon,Radius,24T Carbon,Parallel,4.2mm,All-Round Target,400,9.47,6.13,4.2,32.0,0.005
+arr_sky_rad_450,Skylon,Radius,24T Carbon,Parallel,4.2mm,All-Round Target,450,8.63,5.99,4.2,32.0,0.005
+arr_sky_rad_500,Skylon,Radius,24T Carbon,Parallel,4.2mm,All-Round Target,500,8.0,5.88,4.2,32.0,0.005
+arr_sky_rad_550,Skylon,Radius,24T Carbon,Parallel,4.2mm,All-Round Target,550,7.47,5.77,4.2,32.0,0.005
+arr_sky_rad_600,Skylon,Radius,24T Carbon,Parallel,4.2mm,All-Round Target,600,7.09,5.71,4.2,32.0,0.005
+arr_sky_rad_650,Skylon,Radius,24T Carbon,Parallel,4.2mm,All-Round Target,650,6.42,5.6,4.2,32.0,0.005
+arr_sky_rad_700,Skylon,Radius,24T Carbon,Parallel,4.2mm,All-Round Target,700,6.17,5.58,4.2,32.0,0.005
+arr_sky_rad_800,Skylon,Radius,24T Carbon,Parallel,4.2mm,All-Round Target,800,5.8,5.48,4.2,32.0,0.005
+arr_sky_rad_900,Skylon,Radius,24T Carbon,Parallel,4.2mm,All-Round Target,900,5.34,5.36,4.2,32.0,0.005
+arr_av_tecone_400,Avalon,Tec One,All-Carbon,Parallel,4.2mm,All-Round Target,400,9.1,6.08,4.2,32.0,0.005
+arr_av_tecone_500,Avalon,Tec One,All-Carbon,Parallel,4.2mm,All-Round Target,500,7.8,5.84,4.2,32.0,0.005
+arr_av_tecone_600,Avalon,Tec One,All-Carbon,Parallel,4.2mm,All-Round Target,600,6.9,5.68,4.2,32.0,0.005
+arr_av_tecone_700,Avalon,Tec One,All-Carbon,Parallel,4.2mm,All-Round Target,700,6.1,5.54,4.2,32.0,0.005
+arr_av_tecone_800,Avalon,Tec One,All-Carbon,Parallel,4.2mm,All-Round Target,800,5.6,5.44,4.2,32.0,0.005
+arr_av_classic_500,Avalon,Classic,All-Carbon,Parallel,4.2mm,Club / Entry Target,500,8.1,5.9,4.2,32.0,0.006
+arr_av_classic_600,Avalon,Classic,All-Carbon,Parallel,4.2mm,Club / Entry Target,600,7.2,5.72,4.2,32.0,0.006
+arr_av_classic_700,Avalon,Classic,All-Carbon,Parallel,4.2mm,Club / Entry Target,700,6.4,5.58,4.2,32.0,0.006
+arr_sph_exo_500,Sphere,ExoSphere,All-Carbon,Parallel,4.2mm,Club / All-Round,500,7.9,5.85,4.2,33.0,0.005
+arr_sph_exo_600,Sphere,ExoSphere,All-Carbon,Parallel,4.2mm,Club / All-Round,600,6.95,5.68,4.2,33.0,0.005
+arr_sph_exo_700,Sphere,ExoSphere,All-Carbon,Parallel,4.2mm,Club / All-Round,700,6.2,5.55,4.2,33.0,0.005
+arr_cx_irid_500,Cross-X,Iridium,All-Carbon,Parallel,4.2mm,Outdoor Target,500,7.5,5.78,4.2,32.0,0.003
+arr_cx_irid_600,Cross-X,Iridium,All-Carbon,Parallel,4.2mm,Outdoor Target,600,6.6,5.62,4.2,32.0,0.003
+arr_vic_3dhv_350,Victory,3DHV,High-Mod Carbon,Parallel,5.2mm,3D / Field Fast,350,6.5,6.2,5.18,32.0,0.001
+arr_vic_3dhv_400,Victory,3DHV,High-Mod Carbon,Parallel,5.2mm,3D / Field Fast,400,5.9,6.12,5.18,32.0,0.001
+arr_vic_3dhv_500,Victory,3DHV,High-Mod Carbon,Parallel,5.2mm,3D / Field Fast,500,5.1,6.02,5.18,32.0,0.001
+arr_sky_quan_350,Skylon,Quantic 3K,24T 3K Carbon,Parallel,5.2mm,3D / Field,350,8.6,6.52,5.2,33.0,0.003
+arr_sky_quan_400,Skylon,Quantic 3K,24T 3K Carbon,Parallel,5.2mm,3D / Field,400,7.8,6.4,5.2,33.0,0.003
+arr_sky_quan_500,Skylon,Quantic 3K,24T 3K Carbon,Parallel,5.2mm,3D / Field,500,6.9,6.28,5.2,33.0,0.003
+arr_sky_quan_600,Skylon,Quantic 3K,24T 3K Carbon,Parallel,5.2mm,3D / Field,600,6.1,6.18,5.2,33.0,0.003
+arr_gt_air_300,Gold Tip,AirStrike,High-Mod Carbon,Parallel,5.2mm,3D / Field Fast,300,8.5,6.65,5.18,32.0,0.001
+arr_gt_air_340,Gold Tip,AirStrike,High-Mod Carbon,Parallel,5.2mm,3D / Field Fast,340,7.8,6.55,5.18,32.0,0.001
+arr_gt_air_400,Gold Tip,AirStrike,High-Mod Carbon,Parallel,5.2mm,3D / Field Fast,400,7.2,6.45,5.18,32.0,0.001
+arr_be_ramp_300,Black Eagle,Rampage,All-Carbon,Parallel,5.2mm,3D / Field,300,8.7,6.71,5.18,32.0,0.001
+arr_be_ramp_350,Black Eagle,Rampage,All-Carbon,Parallel,5.2mm,3D / Field,350,8.2,6.63,5.18,32.0,0.001
+arr_be_ramp_400,Black Eagle,Rampage,All-Carbon,Parallel,5.2mm,3D / Field,400,7.4,6.5,5.18,32.0,0.001
+arr_easton_axis5_340,Easton,5mm Axis,All-Carbon,Parallel,5.2mm,3D / Heavy Field,340,9.5,6.78,5.18,32.0,0.003
+arr_easton_axis5_400,Easton,5mm Axis,All-Carbon,Parallel,5.2mm,3D / Heavy Field,400,9.0,6.68,5.18,31.5,0.003
+arr_easton_axis5_500,Easton,5mm Axis,All-Carbon,Parallel,5.2mm,3D / Heavy Field,500,8.1,6.53,5.18,31.0,0.003
+arr_sky_edge_350,Skylon,Edge,24T Carbon,Parallel,6.2mm,3D / All-Round,350,8.1,7.39,6.2,33.0,0.005
+arr_sky_edge_400,Skylon,Edge,24T Carbon,Parallel,6.2mm,3D / All-Round,400,7.5,7.3,6.2,33.0,0.005
+arr_sky_edge_500,Skylon,Edge,24T Carbon,Parallel,6.2mm,3D / All-Round,500,6.7,7.18,6.2,33.0,0.005
+arr_sky_edge_600,Skylon,Edge,24T Carbon,Parallel,6.2mm,3D / All-Round,600,6.1,7.08,6.2,33.0,0.005
+arr_sky_edge_700,Skylon,Edge,24T Carbon,Parallel,6.2mm,3D / All-Round,700,5.4,6.98,6.2,33.0,0.005
+arr_sky_phor_400,Skylon,Phoric,24T Carbon,Parallel,6.2mm,3D / Indoor Mid,400,7.6,7.32,6.2,33.0,0.003
+arr_sky_phor_500,Skylon,Phoric,24T Carbon,Parallel,6.2mm,3D / Indoor Mid,500,6.8,7.2,6.2,33.0,0.003
+arr_sky_phor_600,Skylon,Phoric,24T Carbon,Parallel,6.2mm,3D / Indoor Mid,600,6.2,7.1,6.2,33.0,0.003
+arr_gt_vel_340,Gold Tip,Velocity,All-Carbon,Parallel,6.2mm,3D / Fast Standard,340,8.2,7.47,6.25,32.0,0.003
+arr_gt_vel_400,Gold Tip,Velocity,All-Carbon,Parallel,6.2mm,3D / Fast Standard,400,7.4,7.37,6.25,32.0,0.003
+arr_gt_vel_500,Gold Tip,Velocity,All-Carbon,Parallel,6.2mm,3D / Fast Standard,500,6.3,7.26,6.25,30.0,0.003
+arr_gt_hunt_340,Gold Tip,Hunter Pro,All-Carbon,Parallel,6.2mm,3D / All-Round,340,8.9,7.62,6.25,32.0,0.001
+arr_gt_hunt_400,Gold Tip,Hunter Pro,All-Carbon,Parallel,6.2mm,3D / All-Round,400,8.2,7.49,6.25,32.0,0.001
+arr_gt_hunt_500,Gold Tip,Hunter Pro,All-Carbon,Parallel,6.2mm,3D / All-Round,500,7.3,7.39,6.25,30.0,0.001
+arr_gt_trad_400,Gold Tip,Traditional,All-Carbon,Parallel,6.2mm,Trad / Heavy 3D,400,9.3,7.62,6.25,32.0,0.003
+arr_gt_trad_500,Gold Tip,Traditional,All-Carbon,Parallel,6.2mm,Trad / Heavy 3D,500,8.6,7.52,6.25,32.0,0.003
+arr_gt_trad_600,Gold Tip,Traditional,All-Carbon,Parallel,6.2mm,Trad / Heavy 3D,600,7.8,7.42,6.25,30.0,0.003
+arr_be_carn_300,Black Eagle,Carnivore,All-Carbon,Parallel,6.2mm,3D / Indoor Mid,300,8.5,7.57,6.21,32.0,0.001
+arr_be_carn_350,Black Eagle,Carnivore,All-Carbon,Parallel,6.2mm,3D / Indoor Mid,350,7.5,7.42,6.21,32.0,0.001
+arr_be_carn_400,Black Eagle,Carnivore,All-Carbon,Parallel,6.2mm,3D / Indoor Mid,400,6.8,7.32,6.21,32.0,0.001
+arr_easton_65_340,Easton,6.5 Bowhunter / Target,All-Carbon,Parallel,6.2mm,3D / All-Round,340,9.3,7.54,6.2,32.0,0.003
+arr_easton_65_400,Easton,6.5 Bowhunter / Target,All-Carbon,Parallel,6.2mm,3D / All-Round,400,8.4,7.44,6.2,31.5,0.003
+arr_easton_65_500,Easton,6.5 Bowhunter / Target,All-Carbon,Parallel,6.2mm,3D / All-Round,500,7.3,7.32,6.2,31.0,0.003
+arr_sky_bruxx_350,Skylon,Bruxx 23,24T Carbon,Parallel,8.0mm+ Fat,Indoor Fat,350,8.1,9.05,8.0,33.0,0.0015
+arr_sky_bruxx_400,Skylon,Bruxx 23,24T Carbon,Parallel,8.0mm+ Fat,Indoor Fat,400,7.4,8.95,8.0,33.0,0.0015
+arr_sky_bruxx_450,Skylon,Bruxx 23,24T Carbon,Parallel,8.0mm+ Fat,Indoor Fat,450,6.95,8.88,8.0,33.0,0.0015
+arr_sky_bruxx_500,Skylon,Bruxx 23,24T Carbon,Parallel,8.0mm+ Fat,Indoor Fat,500,6.5,8.82,8.0,33.0,0.0015
+arr_easton_sd23_325,Easton,Superdrive 23,High-Mod Carbon,Parallel,8.0mm+ Fat,Indoor Fat,325,7.43,9.25,8.2,33.5,0.002
+arr_easton_sd23_375,Easton,Superdrive 23,High-Mod Carbon,Parallel,8.0mm+ Fat,Indoor Fat,375,6.9,9.19,8.2,33.5,0.002
+arr_easton_sd23_475,Easton,Superdrive 23,High-Mod Carbon,Parallel,8.0mm+ Fat,Indoor Fat,475,6.35,9.14,8.2,33.5,0.002
+arr_vic_vtac23_300,Victory,V-TAC 23,High-Mod Carbon,Parallel,8.0mm+ Fat,Indoor Fat,300,7.8,9.22,7.98,32.5,0.001
+arr_vic_vtac23_350,Victory,V-TAC 23,High-Mod Carbon,Parallel,8.0mm+ Fat,Indoor Fat,350,7.3,9.14,7.98,32.5,0.001
+arr_vic_vtac23_400,Victory,V-TAC 23,High-Mod Carbon,Parallel,8.0mm+ Fat,Indoor Fat,400,6.9,9.09,7.98,32.5,0.001
+arr_be_ps23_300,Black Eagle,PS23,All-Carbon,Parallel,8.0mm+ Fat,Indoor Fat,300,8.2,9.14,8.0,32.0,0.001
+arr_be_ps23_350,Black Eagle,PS23,All-Carbon,Parallel,8.0mm+ Fat,Indoor Fat,350,7.9,9.14,8.0,32.0,0.001
+arr_be_ps23_400,Black Eagle,PS23,All-Carbon,Parallel,8.0mm+ Fat,Indoor Fat,400,7.3,9.14,8.0,32.0,0.001
+arr_be_ps23_500,Black Eagle,PS23,All-Carbon,Parallel,8.0mm+ Fat,Indoor Fat,500,7.1,9.14,8.0,32.0,0.001
+arr_gt_93_300,Gold Tip,Nine.3 Max,All-Carbon,Parallel,8.0mm+ Fat,Indoor Fat,300,8.4,9.27,8.15,32.0,0.001
+arr_gt_93_350,Gold Tip,Nine.3 Max,All-Carbon,Parallel,8.0mm+ Fat,Indoor Fat,350,7.7,9.25,8.15,32.0,0.001
+arr_easton_x23_2312,Easton,X23 (2312),7178-T9 Aluminum,Parallel,8.0mm+ Fat,Indoor Fat,423,9.5,9.22,8.61,33.0,0.001
+arr_easton_x23_2314,Easton,X23 (2314),7178-T9 Aluminum,Parallel,8.0mm+ Fat,Indoor Fat,391,10.8,9.07,8.36,33.5,0.001
+arr_easton_x23_2315,Easton,X23 (2315),7178-T9 Aluminum,Parallel,8.0mm+ Fat,Indoor Fat,340,11.8,9.27,8.51,34.0,0.001
+arr_easton_x23_2318,Easton,X23 (2318),7178-T9 Aluminum,Parallel,8.0mm+ Fat,Indoor Fat,300,13.7,9.27,8.36,34.25,0.001
+arr_easton_rx7_21_525,Easton,RX7 (21-525),7178 Aluminum,Rear-Tapered,8.0mm+ Fat,Indoor Fat,525,9.3,8.33,7.62,32.5,0.001
+arr_easton_rx7_22_475,Easton,RX7 (22-475),7178 Aluminum,Rear-Tapered,8.0mm+ Fat,Indoor Fat,475,9.7,8.84,8.13,33.5,0.001
+arr_easton_rx7_23_420,Easton,RX7 (23-420),7178 Aluminum,Rear-Tapered,8.0mm+ Fat,Indoor Fat,420,10.4,9.27,8.51,33.75,0.001
+arr_easton_x7_1914,Easton,X7 Eclipse (1914),7178-T9 Aluminum,Parallel,6.2mm,Indoor / Club Alu,658,9.6,7.54,6.83,31.5,0.001
+arr_easton_x7_2014,Easton,X7 Eclipse (2014),7178-T9 Aluminum,Parallel,8.0mm+ Fat,Indoor Alu,579,9.6,7.94,7.23,32.0,0.001
+arr_easton_x7_2114,Easton,X7 Eclipse (2114),7178-T9 Aluminum,Parallel,8.0mm+ Fat,Indoor Alu,510,9.9,8.33,7.62,32.5,0.001
+arr_easton_x7_2214,Easton,X7 Eclipse (2214),7178-T9 Aluminum,Parallel,8.0mm+ Fat,Indoor Alu,425,11.4,8.73,8.02,33.0,0.001

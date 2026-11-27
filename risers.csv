@@ -1,0 +1,71 @@
+id,brand,model,length_in,material,cutout_past_center_mm,mass_g,barebow_optimized,notes
+ris_bern_luxor25,Bernardini,Luxor 25,25,6082-T6 Aluminum,4.3,1380,Yes,Iconic Italian barebow riser with modular weight inserts
+ris_bern_nilo25,Bernardini,Nilo 25,25,6082-T6 Aluminum,4.2,1320,Yes,Classic Italian machined barebow/recurve riser
+ris_border_temp25,Border Archery,Tempest 25,25,CNC Aluminum,4.5,1500,Yes,Scottish high-deflex CNC barebow/recurve riser with internal weight tuning
+ris_border_temp27,Border Archery,Tempest 27,27,CNC Aluminum,4.5,1620,Yes,27in high-deflex Scottish barebow riser
+ris_cd_wf23,CD Archery,WF23,23,6061-T6 Aluminum,4.8,1550,Yes,23in dedicated barebow platform
+ris_cd_wf25,CD Archery,WF25 Xtreme,25,6061-T6 Aluminum,5.0,1650,Yes,Wide sight window; dedicated heavy US barebow staple
+ris_cd_wf27,CD Archery,WF27 XO,27,6061-T6 Aluminum,5.0,1750,Yes,27in dedicated barebow platform
+ris_fiv_argon25,Fivics,Argon X 25,25,6061-T6 Aluminum,4.0,1240,Hybrid,Mid-high target riser
+ris_fiv_titan25,Fivics,Titan EX 25,25,7075 Aluminum,4.0,1320,Hybrid,High-end CNC aluminum riser
+ris_fiv_vellator25,Fivics,Vellator V2 25,25,6061-T6 Aluminum,4.0,1260,Hybrid,CNC aluminum target riser
+ris_fiv_vellator3_25,Fivics,Vellator V3 25,25,6061-T6 Aluminum,4.0,1280,Hybrid,Updated flagship CNC Fivics riser
+ris_gillo_g1_25,Gillo,G1 / G1N 25,25,6061-T6 Aluminum,4.0,1350,Yes,Classic barebow riser with bottom weight slots
+ris_gillo_g2k_25,Gillo,G2K 25,25,6061-T6 Aluminum,4.0,1180,Hybrid,Lighter Gillo CNC riser compatible with G1/GT barebow weights
+ris_gillo_gf25,Gillo,GF 25,25,7075 Aluminum,4.5,1420,Yes,Heavy barebow balance; floating pockets
+ris_gillo_gf27,Gillo,GF 27,27,7075 Aluminum,4.5,1520,Yes,Heavy 27in barebow riser
+ris_gillo_gq23,Gillo,GQ 23,23,6061-T6 Aluminum,4.0,1250,Yes,Compact 23in barebow/recurve riser
+ris_gillo_gq25,Gillo,GQ 25,25,6061-T6 Aluminum,4.0,1320,Yes,Mid-weight target/barebow riser
+ris_gillo_gt25,Gillo,GT 25,25,6061-T6 Aluminum,4.5,1350,Yes,Floating limb pockets (+/-30% adjustment); integrated weight options
+ris_gillo_gt27,Gillo,GT 27,27,6061-T6 Aluminum,4.5,1450,Yes,Floating limb pockets; popular long-draw barebow riser
+ris_gillo_gx2_25,Gillo,GX2 25,25,6061-T6 Aluminum,4.5,1340,Yes,Hydroformed + CNC floating limb pockets; top barebow value choice (up to ~44#)
+ris_gillo_gx2_27,Gillo,GX2 27,27,6061-T6 Aluminum,4.5,1440,Yes,27in GX2 with floating pockets and full Gillo barebow weight compatibility
+ris_hoyt_arcos25,Hoyt,Arcos 25,25,6061 Aluminum,4.0,1338,Hybrid,Mid-range ILF aluminum target/barebow riser
+ris_hoyt_gmx3_25,Hoyt,GMX 3 25,25,7075 Aluminum,4.2,1315,Hybrid,Flagship ILF aluminum riser; accepts Hoyt barebow weights
+ris_hoyt_rcrv_pod25,Hoyt,RCRV Podium 25,25,Machined Aluminum,4.0,1280,Hybrid,Hoyt intermediate CNC ILF riser
+ris_hoyt_satori19,Hoyt,Satori 19,19,Forged Aluminum,3.2,1080,Traditional,Short ILF trad/barebow hunting riser
+ris_hoyt_satori21,Hoyt,Satori 21,21,Forged Aluminum,3.2,1150,Traditional,21in ILF trad/barebow riser
+ris_hoyt_xceed25,Hoyt,Xceed 25,25,7075 Aluminum,4.2,1270,Yes,Widely used on podiums for both recurve and barebow
+ris_hoyt_xceed27,Hoyt,Xceed 27,27,7075 Aluminum,4.2,1360,Yes,27in Xceed barebow/target riser
+ris_kin_elezo25,Kinetic,Elezo 25,25,6061-T6 Aluminum,4.0,1340,Yes,Budget barebow riser with integrated bottom weight system
+ris_kin_evolium25,Kinetic,Evolium 25,25,Forged Aluminum,3.8,1170,Hybrid,Popular intermediate club/barebow ILF riser
+ris_kin_novius25,Kinetic,Novius 25,25,Forged Aluminum,3.8,1150,Hybrid,Entry-to-intermediate ILF riser
+ris_kin_sovren25,Kinetic,Sovren 25,25,6061-T6 Aluminum,4.0,1230,Hybrid,CNC machined value target riser
+ris_kin_sovren27,Kinetic,Sovren 27,27,6061-T6 Aluminum,4.0,1280,Hybrid,Affordable 27in ILF riser
+ris_kin_vygo25,Kinetic,Vygo 25,25,6061-T6 Aluminum,4.0,1220,Yes,Popular value barebow riser with included weight system
+ris_mk_alpha25,MK Archery,MK Alpha 25,25,7075 Aluminum,4.0,1340,Hybrid,Dual-formula/ILF compatible Korean flagship
+ris_mk_beta25,MK Archery,MK Beta 25,25,7075 Aluminum,4.0,1290,Hybrid,Precision CNC Korean ILF riser
+ris_mk_s25,MK Archery,MK S 25,25,7075 Aluminum,4.0,1260,Hybrid,Lighter CNC target riser
+ris_mk_z25,MK Archery,MK Z 25,25,7075 Aluminum,4.0,1320,Hybrid,Stiff CNC aluminum target riser
+ris_mybo_elite25,Mybo,Elite 25,25,6082-T6 Aluminum,4.0,1270,Hybrid,"Stiff target riser, accepts Mybo barebow weights"
+ris_mybo_elite27,Mybo,Elite 27,27,6082-T6 Aluminum,4.0,1340,Hybrid,27in target/barebow riser
+ris_mybo_mykan25,Mybo,Mykan 25,25,6082-T6 Aluminum,4.5,1650,Yes,Dedicated UK barebow geometry; accepts 350g integrated master weight
+ris_mybo_mykan27,Mybo,Mykan 27,27,6082-T6 Aluminum,4.5,1780,Yes,Dedicated 27in UK barebow riser; Cerakote finish; 350g master weight option
+ris_mybo_wave27,Mybo,Wave 27,27,6082-T6 Aluminum,4.0,1290,Hybrid,Popular affordable 27in machined aluminum riser for tall barebow archers
+ris_mybo_wavexr23,Mybo,Wave XR 23,23,6082-T6 Aluminum,4.0,1140,Hybrid,Compact machined UK riser
+ris_mybo_wavexr25,Mybo,Wave XR 25,25,6082-T6 Aluminum,4.0,1220,Hybrid,Machined UK target/barebow riser
+ris_sf_evo25,Sebastien Flute,Evo 25,25,Forged Aluminum,3.8,1180,Hybrid,Mid-range forged target/barebow riser
+ris_sf_vulcan25,Sebastien Flute,Vulcan X 25,25,CNC Aluminum,4.0,1280,Hybrid,Refined machined aluminum riser popular in Europe
+ris_spig_bb25,Spigarelli,BB (Barebow) 25,25,Aluminum,4.2,1460,Yes,Dedicated barebow geometry with removable internal weights
+ris_spig_dms25,Spigarelli,DMS 25,25,Aluminum,4.0,1350,Yes,Barebow/recurve modular balance
+ris_spig_rev2_25,Spigarelli,Revolution 2 25,25,3-Layer Aluminum,3.8,1280,Yes,Vibration-damping 3-plate laminated riser
+ris_spig_zen25,Spigarelli,Zen 25,25,Aluminum,4.0,1380,Yes,Barebow integrated weight design
+ris_top_unison25,Topoint,Unison 25,25,6061-T6 Aluminum,4.2,1360,Yes,Wide-profile budget CNC barebow riser
+ris_uukha_xpro3_25,Uukha,Xpro3 25,25,100% Monolith Carbon,4.0,1125,Hybrid,Ultra-light monolith carbon ILF riser; allows high custom weight placement
+ris_uukha_xpro3_27,Uukha,Xpro3 27,27,100% Monolith Carbon,4.0,1225,Hybrid,27in monolith carbon ILF riser for long-draw setups
+ris_wns_delta25,WNS,Delta NX 25,25,Cast/Forged Aluminum,3.8,1210,Hybrid,Solid budget entry ILF riser
+ris_wns_elnath25,WNS,Elnath FX 25,25,Forged Aluminum,3.8,1180,Hybrid,Mid-range forged riser widely recommended for intermediate archers
+ris_wns_explore25,WNS,Explore DX 25,25,Die-Cast Aluminum,3.5,1150,No,Entry-level club riser (poundage limit ~36#)
+ris_wns_fc100_25,WNS,FC-100 25,25,Carbon,3.8,1180,No,Value carbon target riser
+ris_wns_motive25,WNS,Motive FX 25,25,Forged Aluminum,3.8,1120,Hybrid,Mid-range forged aluminum club/target riser
+ris_wns_quantum25,WNS,Quantum AX 25,25,6061-T6 Aluminum,4.0,1300,Hybrid,Machined CNC riser with classic W&W feel; popular step-up barebow/recurve
+ris_wns_vantage25,WNS,Vantage AX 25,25,6061-T6 Aluminum,4.0,1220,Hybrid,Top WNS CNC aluminum target/barebow riser
+ris_ww_atfdx25,Wiawis,ATF-DX 25,25,6061-T6 Aluminum,4.0,1360,Hybrid,Damped aluminum target riser
+ris_ww_atfx25,Wiawis,ATF-X 25,25,6061-T6 Aluminum,4.0,1300,Hybrid,Very stiff target aluminum riser popular with barebow shooters
+ris_ww_atfx27,Wiawis,ATF-X 27,27,6061-T6 Aluminum,4.0,1360,Hybrid,27in high-rigidity aluminum riser
+ris_ww_metadx25,Wiawis,Meta DX 25,25,Graphene Carbon,3.8,1340,No,High-end carbon Olympic recurve riser
+ris_ww_radical25,Wiawis,Radical Pro 25,25,Graphene Carbon,3.8,1300,No,Carbon target riser
+ris_ww_winex25,Wiawis,Winex 25,25,Forged Aluminum,3.8,1250,Hybrid,Mid-high forged aluminum riser
+ris_custom_23,Custom / Other,Generic ILF 23,23,Aluminum / Carbon,4.0,1200,Hybrid,User-defined 23in ILF riser
+ris_custom_25,Custom / Other,Generic ILF 25,25,Aluminum / Carbon,4.0,1300,Hybrid,User-defined 25in ILF riser
+ris_custom_27,Custom / Other,Generic ILF 27,27,Aluminum / Carbon,4.0,1400,Hybrid,User-defined 27in ILF riser

@@ -1,0 +1,48 @@
+id,brand,model,vane_type,profile,length_mm,height_mm,height_in,weight_gr,stiffness_1_to_5,clearance_forgiveness_1_to_5,recommended_use
+vn_xsw_40_low,XS Wings,40mm Low Profile,Spin Wing,Shield Low,40.0,9.5,0.37,1.3,2,5,Outdoor 50m-70m (Micro)
+vn_xsw_50_low,XS Wings,50mm Low Profile,Spin Wing,Shield Low,50.0,11.9,0.47,1.6,2,5,Outdoor 50m / Field
+vn_xsw_50_high,XS Wings,50mm High Profile,Spin Wing,Shield High,50.0,13.5,0.53,1.8,2,4,Field / Wind Control
+vn_xsw_60_low,XS Wings,60mm Low Profile,Spin Wing,Shield Low,60.0,12.0,0.47,1.9,2,5,Outdoor / Barebow Field
+vn_xsw_60_high,XS Wings,60mm High Profile,Spin Wing,Shield High,60.0,14.5,0.57,2.2,2,4,Short Range / Indoor
+vn_xsw_70_low,XS Wings,70mm Low Profile,Spin Wing,Shield Low,70.0,12.5,0.49,2.3,2,4,Indoor / 3D
+vn_xsw_100_ind,XS Wings,100mm Indoor,Spin Wing,Shield High,100.0,16.0,0.63,3.8,2,4,Indoor 18m Fat Shafts
+vn_jet6_orig_175,Jet6,"Original 1.75""",Spin Wing,Curved Parabolic,44.5,10.5,0.41,1.2,2,5,Outdoor / Barebow Field
+vn_jet6_orig_200,Jet6,"Original 2.0""",Spin Wing,Curved Parabolic,50.8,11.5,0.45,1.5,2,5,Outdoor / Field
+vn_jet6_orig_250,Jet6,"Original 2.5""",Spin Wing,Curved Parabolic,63.5,12.5,0.49,1.9,2,4,Indoor / Field
+vn_jet6_s_175,Jet6,"S-Series 1.75""",Spin Wing,Low Curved,44.5,9.8,0.39,1.1,2,5,Outdoor 50m-70m Wind
+vn_jet6_shark_40,Jet6,"Shark 4.0"" Indoor",Spin Wing,Shark Fin,101.6,14.0,0.55,3.2,2,4,Indoor 18m Fat Shafts
+vn_gp_spin_175,Gas Pro,"GP Spin 1.75""",Spin Wing,Parabolic,44.5,10.2,0.4,1.1,2,5,Outdoor Target / Field
+vn_gp_soft_200,Gas Pro,"Soft+ Ultra 2.0""",Spin Wing,Parabolic,54.0,12.0,0.47,1.0,1,5,Outdoor / Indoor All-Round
+vn_gp_field_200,Gas Pro,"Field Efficient 2.0""",Spin Wing,Field Cut,50.8,11.2,0.44,1.4,2,5,WA Field / Barebow
+vn_gp_wind_200,Gas Pro,"Wind Efficient 2.0""",Spin Wing,Low Cut,50.8,10.0,0.39,1.3,2,5,Windy Outdoor
+vn_gp_ind_400,Gas Pro,"Indoor 4.0""",Spin Wing,High Indoor,101.6,14.5,0.57,3.0,2,4,Indoor 18m Fat Shafts
+vn_gp_ind_475,Gas Pro,"Indoor 4.75""",Spin Wing,Max Indoor,120.6,16.5,0.65,3.9,2,4,Indoor 18m Heavy Fat Shafts
+vn_spd_15,Spider Vanes,"1.5"" Spin",Spin Wing,Compact Shield,38.1,9.5,0.37,1.0,2,5,Outdoor 70m / Fast Limbs
+vn_spd_18,Spider Vanes,"1.8"" Spin",Spin Wing,Shield,45.7,11.0,0.43,1.3,2,5,Outdoor 50m / Field
+vn_eli_p2,Eli Vanes,"P2 (1.75"")",Spin Wing,Low Profile,44.5,10.2,0.4,1.3,2,5,Outdoor / Wind
+vn_eli_p3,Eli Vanes,"P3 (1.75"")",Spin Wing,Medium Profile,44.5,11.0,0.43,1.4,2,5,Outdoor / Field
+vn_rom_175,Range-O-Matic,"Original Spin Wing 1.75""",Spin Wing,Classic Curl,44.5,10.5,0.41,1.1,1,5,Outdoor Classic
+vn_rom_280,Range-O-Matic,"Spin Wing 2.8"" Indoor",Spin Wing,Classic Curl,71.1,13.0,0.51,2.0,1,4,Indoor 18m
+vn_boh_air_20,Bohning,"Air 2.0""",Plastic Vane,Low Shield,50.8,7.6,0.3,4.5,4,3,Outdoor / Max Clearance
+vn_boh_imp_30,Bohning,"Impulse 3.0""",Plastic Vane,Ultra-Low Profile,76.2,7.6,0.3,5.0,3,4,Barebow Deep Crawl / Tight Clearance
+vn_boh_imp_40,Bohning,"Impulse 4.0""",Plastic Vane,Ultra-Low Profile,101.6,7.6,0.3,7.0,3,4,Indoor Barebow Deep Crawl
+vn_boh_ice_30,Bohning,"Ice 3.0""",Plastic Vane,Low Shield,76.2,7.6,0.3,6.5,4,3,Indoor / 3D Clearance
+vn_boh_x_175,Bohning,"X-Vane 1.75""",Plastic Vane,Shield,44.5,10.2,0.4,3.5,4,2,Outdoor / 3D
+vn_boh_x_225,Bohning,"X-Vane 2.25""",Plastic Vane,Low Shield,57.2,8.1,0.32,5.8,4,3,Outdoor / Field
+vn_boh_heat_25,Bohning,"Heat 2.5""",Plastic Vane,Low-Mid,63.5,10.4,0.41,6.0,5,2,3D / Stiff Vane
+vn_boh_blazer_20,Bohning,"Blazer 2.0""",Plastic Vane,High-Lift,50.8,13.5,0.53,6.1,5,1,3D / Compound (Caution on Barebow Crawl)
+vn_aae_wav_20,AAE,"WAV 2.0""",Plastic Vane (Thin),Ultra-Thin Low,50.8,8.4,0.33,1.7,2,5,Outdoor / Barebow Durable Spin Alternative
+vn_aae_ep16,AAE,"Plastifletch EP-16 (1.75"")",Plastic Vane,Standard,44.5,9.7,0.38,3.8,3,3,Club / All-Round
+vn_aae_ep23,AAE,"Plastifletch EP-23 (2.38"")",Plastic Vane,Standard,60.5,12.7,0.5,5.6,3,2,Club / Indoor
+vn_aae_trad_30,AAE,"Trad Vane 3.0""",Soft Plastic Vane,Feather-Flex,76.2,12.7,0.5,10.5,2,4,Barebow / Trad Wet-Weather Indoor/3D
+vn_aae_trad_40,AAE,"Trad Vane 4.0""",Soft Plastic Vane,Feather-Flex,101.6,12.7,0.5,13.5,2,4,Indoor Fat Shafts / Heavy Rear
+vn_ff_187,Flex-Fletch,"FFP-187 (1.87"")",Plastic Vane,Low Profile,47.5,7.9,0.31,3.1,3,4,Outdoor / Field
+vn_ff_360,Flex-Fletch,"FFP-360 (3.6"")",Plastic Vane,Medium-High,91.4,11.9,0.47,8.9,3,3,Indoor 18m
+vn_fth_20_low,Natural Feather,"2.0"" Low-Profile Shield",Feather,Low Shield,50.8,8.5,0.33,1.4,1,5,Barebow Outdoor / Extreme Clearance
+vn_fth_25_sh,Natural Feather,"2.5"" Shield",Feather,Shield,63.5,11.0,0.43,1.8,1,5,3D / Field / Barebow
+vn_fth_30_par,Natural Feather,"3.0"" Parabolic",Feather,Parabolic,76.2,12.7,0.5,2.2,1,5,3D / Indoor / Barebow
+vn_fth_30_sh,Natural Feather,"3.0"" Shield",Feather,Shield,76.2,13.5,0.53,2.3,1,5,3D / Indoor / Barebow
+vn_fth_40_par,Natural Feather,"4.0"" Parabolic",Feather,Parabolic,101.6,14.5,0.57,2.8,1,5,Indoor 18m / Fat Shafts
+vn_fth_40_sh,Natural Feather,"4.0"" Shield",Feather,Shield,101.6,15.5,0.61,2.9,1,5,Indoor 18m / Fat Shafts
+vn_fth_50_par,Natural Feather,"5.0"" Parabolic",Feather,Parabolic,127.0,15.8,0.62,3.5,1,5,Indoor 18m Max Drag / Trad
+vn_fth_50_sh,Natural Feather,"5.0"" Shield",Feather,Shield,127.0,16.5,0.65,3.6,1,5,Indoor 18m Max Drag / Trad
