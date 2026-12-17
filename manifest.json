@@ -1,0 +1,18 @@
+{
+  "name": "BarebowLab",
+  "short_name": "BarebowLab",
+  "description": "Mobile-First ILF Barebow Dynamic Spine, Weights & Balance, Vanes Clearance, Bare-Shaft Tuning & 5m-50m Crawl Table (EN/DE)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07090e",
+  "theme_color": "#07090e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
